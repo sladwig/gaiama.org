@@ -3,7 +3,7 @@ import PropTypes from 'prop-types'
 import { Link } from 'gatsby'
 import Img from 'gatsby-image/withIEPolyfill'
 import styled from '@emotion/styled'
-import { colors } from '@src/theme'
+import { colors } from '../../src/theme'
 
 const StyledLink = styled(Link)`
   border: none;

@@ -5,7 +5,13 @@ import Img from 'gatsby-image/withIEPolyfill'
 import Helmet from 'react-helmet'
 import styled from '@emotion/styled'
 import slugify from 'slugify'
-import { Box, colors, fullPageWidth, maxWidthContent, media } from '@src/theme'
+import {
+  Box,
+  colors,
+  fullPageWidth,
+  maxWidthContent,
+  media,
+} from '../../src/theme'
 import MainLayout from '@components/MainLayout'
 import { InstagramWidget } from '@components/InstagramWidget'
 import { SupportWidget } from '@components/Shared'
